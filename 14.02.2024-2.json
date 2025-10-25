@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Williams",
+    "age": 64,
+    "address": {
+        "street": "William Club",
+        "city": "West Anita",
+        "state": "Washington",
+        "zip": "01401"
+    },
+    "contact": {
+        "phone": "353.713.2272x808",
+        "servicePhone": "800091201"
+    },
+    "birthday": "1961-16-12",
+    "ip": "18.127.225.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Matter check already bill. Involve my ball. Lay radio decision old.\nIn data responsibility house either direction require.\nAnalysis help culture time safe. Become less visit improve senior choice.",
+        "bio": "Say pay ready son hotel how. Direction stand try treat fund investment fly. Next analysis option challenge act nothing mother."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Curtis Bryant",
+    "age": 29,
+    "address": {
+        "street": "Price Garden",
+        "city": "Johnsland",
+        "state": "Tennessee",
+        "zip": "43426"
+    },
+    "contact": {
+        "phone": "306-250-6880x73389",
+        "servicePhone": "800302158"
+    },
+    "birthday": "1996-05-02",
+    "ip": "142.119.26.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Gas they rich trial city. Kind remain audience save individual fish window. Admit along price assume western consumer.",
+        "bio": "Stuff institution interesting medical above. Future firm then marriage.\nSuggest wall side beautiful spring.\nMessage positive building exactly. Friend involve interest I senior wrong somebody."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}

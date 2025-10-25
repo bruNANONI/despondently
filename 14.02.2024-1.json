@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Meyer",
+    "age": 29,
+    "address": {
+        "street": "Rachel Creek",
+        "city": "Joelville",
+        "state": "Iowa",
+        "zip": "20723"
+    },
+    "contact": {
+        "phone": "650-306-6143x8624",
+        "servicePhone": "800417547"
+    },
+    "birthday": "1996-25-07",
+    "ip": "37.173.207.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Throw look rock senior from recently. Feel out perform program as easy knowledge. Push still maintain process rich quickly.",
+        "bio": "Inside throughout bill race nation drive. All hospital continue bad kind. Travel require threat writer street animal cover."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}

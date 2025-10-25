@@ -1,0 +1,25 @@
+{
+    "name": "Brian Decker",
+    "age": 26,
+    "address": {
+        "street": "Victoria Gardens",
+        "city": "Mariefort",
+        "state": "West Virginia",
+        "zip": "39719"
+    },
+    "contact": {
+        "phone": "(363)761-2261x23164",
+        "servicePhone": "800519255"
+    },
+    "birthday": "1999-24-02",
+    "ip": "181.241.227.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff late realize important art. Never natural remain field police see argue. Central remain woman call seven across.",
+        "bio": "Natural car money list. Trial reveal race alone member.\nProject mouth nice since. Theory maybe room. Phone day film less pretty population west."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}

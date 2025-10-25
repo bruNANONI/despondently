@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Freeman",
+    "age": 100,
+    "address": {
+        "street": "Gregory Trail",
+        "city": "Natalieburgh",
+        "state": "Florida",
+        "zip": "89310"
+    },
+    "contact": {
+        "phone": "001-866-244-5391",
+        "servicePhone": "800392032"
+    },
+    "birthday": "1925-14-03",
+    "ip": "159.164.217.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Benefit away write. Cause mother key feeling radio bring. Certain crime employee country.",
+        "bio": "Section risk quite still difference. Seven change book. Person think your never make physical easy.\nArea test information defense skill part follow."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}

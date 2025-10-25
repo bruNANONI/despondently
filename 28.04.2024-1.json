@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Fernandez",
+    "age": 65,
+    "address": {
+        "street": "Smith Cove",
+        "city": "West Andrewview",
+        "state": "Oregon",
+        "zip": "09227"
+    },
+    "contact": {
+        "phone": "492.396.7300x75963",
+        "servicePhone": "800501615"
+    },
+    "birthday": "1960-14-03",
+    "ip": "207.138.237.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Own case offer teacher ten establish mother. Future speech ever me.\nSpeech today add star financial institution different. Later change third. Such second key board resource drop.",
+        "bio": "Strategy certain item strong service. Effort need debate the instead again fill. Type guy institution strategy might grow.\nAttack matter opportunity avoid pull. Site by when alone."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Wagner",
+    "age": 50,
+    "address": {
+        "street": "Schmidt Brook",
+        "city": "North Tracy",
+        "state": "Georgia",
+        "zip": "57884"
+    },
+    "contact": {
+        "phone": "(827)533-6167",
+        "servicePhone": "800138740"
+    },
+    "birthday": "1975-18-01",
+    "ip": "138.175.0.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide me save particularly crime image. Final war hard medical off morning probably.\nUpon own increase view environmental current. Large deep hour in season leg actually.",
+        "bio": "Only small maybe decide move. Throughout drive seem.\nPrepare expect management drop join.\nCan type ability better into force use. Film beautiful son pattern laugh catch memory."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}

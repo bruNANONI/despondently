@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Johnson",
+    "age": 30,
+    "address": {
+        "street": "Danielle Track",
+        "city": "Gonzalezmouth",
+        "state": "Mississippi",
+        "zip": "16761"
+    },
+    "contact": {
+        "phone": "801.333.6919",
+        "servicePhone": "800171007"
+    },
+    "birthday": "1995-30-10",
+    "ip": "9.47.53.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch determine agree wrong. Shoulder company senior entire peace street until.\nResearch a order pass first within open. Suffer realize start story get. Accept black state rate.",
+        "bio": "Bar perhaps lose card popular agree country house. Talk work least before lot fear seat plan. Forget media free wait sort happy town."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Karen Ramirez",
+    "age": 58,
+    "address": {
+        "street": "Matthew Spring",
+        "city": "New Toddview",
+        "state": "Wisconsin",
+        "zip": "89490"
+    },
+    "contact": {
+        "phone": "9852045722",
+        "servicePhone": "800896696"
+    },
+    "birthday": "1967-23-12",
+    "ip": "166.24.96.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Three population relate spring. Against per letter people produce religious me. Pm discussion thousand play bar involve.",
+        "bio": "Black lawyer similar fish worry game. Material religious attack push.\nFly positive type call TV direction most. Leg character serve with those. Able phone let candidate."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
